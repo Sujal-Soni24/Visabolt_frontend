@@ -1,0 +1,145 @@
+*{
+    font-family: Inter, sans-serif;
+}
+.headersection{
+    background-color: rgb(247, 250, 247);
+    margin-top: 0%;
+    position: fixed;
+    
+}
+.logo img{
+    width: 150px;
+}
+.search form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.search input{
+    width: 1200px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    border: 1px black solid;
+}
+.search i{
+    font-size: 30px;
+    color:rgb(44, 43, 43);
+}
+.search i:hover{
+    cursor: pointer;
+}
+.guranteed{
+    font-size: 16px;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+}
+.guranteed i{
+    font-size: 30px;
+    color: rgb(44, 43, 43);
+    padding-right: 10px;
+    align-items: center;
+}
+.plane{
+    display: flex;
+}
+.plane span{
+    color: rgb(25, 248, 5);
+}
+.log-logo i{
+    color: rgb(25, 248, 5);
+}
+.log-logo i:hover{
+    color: rgb(56, 56, 248);
+}
+.plane i{
+    color: rgb(25, 248, 5);
+}
+/* First page */
+.box{ 
+    height: 180vh;
+    width: 100vw;
+    background-color: rgb(25, 248, 5);
+}
+.logo-body img{
+    width: 20%;
+    margin-top: 150px;
+    margin-left: 540px;  
+}
+.heading h1{
+    font-size: 125px;
+    font-weight: 900;
+    margin-top: 170px;
+    color: white;
+    padding: 10px ;
+    margin-left: 80px;
+}
+.heading-content p
+    {font-size: 25px;
+    color: white;
+    font-weight: 600;
+    padding: 100px;
+}
+
+/* Second page */
+.box2{ 
+    height: 120vh;
+    width: 100vw;
+    background-color: white;
+}
+.heading2 h1{
+    font-size: 125px;
+    font-weight: 900;
+    margin-top: 170px;
+    color: black;
+    padding: 10px ;
+    margin-left: 80px;
+}
+.heading-content2 p
+    {font-size: 25px;
+    color: black;
+    font-weight: 600;
+    padding: 100px;
+}
+
+/* Third page */
+.box2{ 
+    height: 120vh;
+    width: 100vw;
+    background-color: white;
+}
+.heading3 h1{
+    font-size: 125px;
+    font-weight: 900;
+    margin-top: 170px;
+    color:rgb(25, 248, 5);
+    padding: 10px ;
+    margin-left: 80px;
+}
+.heading-content3 p
+    {font-size: 25px;
+    color:rgb(25, 248, 5);
+    font-weight: 600;
+    padding: 100px;
+}
+/* Footer */
+
+.faq a{
+    text-decoration: none;
+ }
+ .copyright a{
+    text-decoration: none;
+ }
+ .copyright{
+    justify-content: space-evenly;
+ }
+ .social i{
+    padding: 8px;
+
+ }
+ .social{
+    margin-left: 1000px;
+    transform: translate(0% 60%);
+ }

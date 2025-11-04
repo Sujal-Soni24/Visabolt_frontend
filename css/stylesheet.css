@@ -1,0 +1,234 @@
+*{
+    font-family: Inter, sans-serif;
+}
+.headersection{
+    background-color: rgb(25, 248, 5);
+    margin-top: 0%;
+    position: fixed;
+    
+}
+.logo img{
+    width: 150px;
+}
+.search form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.search input{
+    width: 1200px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+}
+.search i{
+    font-size: 30px;
+    color:rgb(44, 43, 43);
+}
+.search i:hover{
+    cursor: pointer;
+}
+.guranteed{
+    font-size: 16px;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+}
+.guranteed i{
+    font-size: 30px;
+    color: rgb(44, 43, 43);
+    padding-right: 10px;
+    align-items: center;
+}
+.plane{
+    display: flex;
+}
+.plane span{
+    color: white;
+}
+.plane i:hover{
+   color: rgb(56, 56, 248);
+}
+.login-icon i:hover{
+   color: rgb(56, 56, 248);
+}
+
+/* Hero section */
+.herosection{
+    display: flex;
+    background-color: rgb(25, 248, 5);
+    height: 180px;
+    padding-left: 170px;
+    width:100%;
+    margin-top: 80px;
+}
+.herosection h1{
+    font-size: 55px;
+    font-weight: 800;
+    color: white;
+}
+.herosection p{
+    font-size: 20px;
+    font-weight: 700;
+    color: rgb(63, 5, 155);
+    margin-top: 10px;
+    padding-left: 360px;
+}
+/* Big search */
+.search2 form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding-right: 150px;
+    padding-top: 18px;
+}
+.search2 input{
+    width: 800px;
+    height: 50px;
+    border-radius: 25px;
+    border: 3px solid rgb(25, 248, 5);
+}
+.search2 i{
+    font-size: 40px;
+    color:rgb(44, 43, 43);
+}
+.search2 i:hover{
+    cursor: pointer;
+}
+.search2 ::placeholder{
+    font-size: large;
+}
+.card img{
+    width: 50%;
+}
+/* .slide{
+    margin-top: 120px;
+    width: 1200px;
+    position: absolute;
+    padding-left: 100px;
+} */
+ /* card section */
+ .cards-section{
+    justify-content: space-evenly;
+    margin-top: 100px;
+    /* position:relative; */
+ }
+ .card{
+    height: 500px;
+    /* border: 1px solid black; */
+    width: 23%;
+    border-radius: 25px;
+    background-color:rgb(251, 252, 246);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+ }
+ .card:hover{
+    box-shadow: 3px 4px 30px rgb(194, 192, 192);
+    cursor: pointer;
+    transform: translateY(-10px); 
+  box-shadow: 0 12px 20px rgba(0,0,0,0.2);
+ }
+ .card-img img{
+    height: 85%;
+    width: 100%;
+    background-image:cover;
+    background-repeat: no-repeat;
+    border-top-left-radius: 25px;
+    border-top-right-radius: 25px;
+ }
+ .card-content{
+    /* padding-left: 10px; */
+    /* justify-content: center; */
+    transform: translate(5%,-60%);
+ }
+ .card-content h4{
+    font-size: 21px;
+    font-weight: 700;
+    color: black;
+ }
+ .card-content span{
+    color: rgb(25, 248, 5);
+    font-weight: 700;
+    font-size: 16px;
+ }
+ .card-content p{
+    color: black;
+    font-size: 16px;
+ }
+ .end h1{
+    color: black;
+    padding: 10px;
+    font-weight: 700;
+    margin-top: 50px;
+ }
+ .footer-card{
+    /* border: 1px solid black; */
+    padding: 20px;
+    border-radius: 20px;
+    background-color: azure;
+ }
+ .footer-card h2{
+    font-weight: 700;
+    color: black;
+ }
+ .footer-card h5{
+    color: black;
+ }
+ .footer-card2 h5{
+    color:white;
+ }
+ .footer-card2 h2{
+    font-weight: 700;
+    color: white;
+ }
+ .footer-card2{
+    /* border: 1px solid black; */
+    padding: 20px;
+    border-radius: 20px;
+    background-color: rgb(25, 248, 5);
+ }
+ .faq{
+    padding: 10px;
+    margin-top: 50px;
+ }
+ .faq span{
+    color: black;
+    font-size: large;
+ }
+ .faq a{
+    text-decoration: none;
+ }
+ .copyright a{
+    text-decoration: none;
+ }
+ .copyright{
+    justify-content: space-evenly;
+ }
+ .social i{
+    padding: 8px;
+
+ }
+ .social{
+    margin-left: 1000px;
+    transform: translate(0% 60%);
+ }
+
+ #searchDropdown {
+      border: 1px solid #ccc;
+      border-top: none;
+      max-height: 150px;
+      overflow-y: auto;
+      display: none; /* hidden until needed */
+      position: absolute;
+      background: white;
+      width: 200px;
+    }
+    #searchDropdown div {
+      padding: 8px;
+      cursor: pointer;
+    }
+    #searchDropdown div:hover {
+      background-color: #f0f0f0;
+    }

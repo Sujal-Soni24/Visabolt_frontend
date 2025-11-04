@@ -1,0 +1,124 @@
+*{
+    font-family: Inter, sans-serif;
+}
+
+.headersection{
+    background-color: rgb(247, 250, 247);
+    margin-top: 0%;
+    position: fixed;
+    
+}
+.logo img{
+    width: 150px;
+}
+.search form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.search input{
+    width: 2500px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    border: 1px black solid;
+    padding: 20px;
+}
+.search i{
+    font-size: 30px;
+    color:rgb(44, 43, 43);
+}
+.search i:hover{
+    cursor: pointer;
+}
+.guranteed{
+    font-size: 16px;
+    font-weight: 600;
+    align-items: center;
+    justify-content: center;
+}
+.guranteed i{
+    font-size: 30px;
+    color: rgb(44, 43, 43);
+    padding-right: 10px;
+    align-items: center;
+}
+.plane{
+    display: flex;
+}
+.plane span{
+    color: rgb(25, 248, 5);
+}
+.log-logo i{
+    color: rgb(25, 248, 5);
+}
+.log-logo i:hover{
+    color: rgb(56, 56, 248);
+}
+.plane i{
+    color: rgb(25, 248, 5);
+}
+
+.herosection img{
+    width: 1000px;
+}
+.main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.main img{
+    max-width: 60%;
+    height: auto;
+    border-radius: 1rem;
+    display: block;
+    margin: 0 auto;
+    margin-top: 4rem;
+}
+.text-overlay{
+    position: absolute;
+    color:white;
+    font-size: 4rem;
+    font-weight: 700;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+.main p{
+    position: absolute;
+    font-size: 1.5rem;
+    font-weight: 500;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    margin-top: 4rem;
+    color: white;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+    border: 1px solid white;
+    border-radius: 2rem;
+    padding: 8px 20px;
+    background-color: rgba(188, 186, 186, 0.3);
+    backdrop-filter: blur(8px);
+}
+.btn{
+    position: absolute;
+    font-size: 1.5rem;
+    font-weight: 500;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    margin-top: 8rem;
+}
+.trust-badge {
+      background-color: #e9f2ff;
+      padding: 8px 12px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+    .visa-info-icon {
+      font-size: 1.5rem;
+      color: #6c63ff;
+    }
